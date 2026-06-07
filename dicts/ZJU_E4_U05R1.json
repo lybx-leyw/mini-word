@@ -1,0 +1,466 @@
+[
+  {
+    "name": "scholar",
+    "trans": [
+      "学者（尤指精于一门文科的）"
+    ],
+    "usphone": "ˈskɑːlər",
+    "ukphone": "ˈskɒlə"
+  },
+  {
+    "name": "epic",
+    "trans": [
+      "史诗般的；漫长而艰难的"
+    ],
+    "usphone": "ˈepɪk",
+    "ukphone": "ˈepɪk"
+  },
+  {
+    "name": "conqueror",
+    "trans": [
+      "征服者"
+    ],
+    "usphone": "ˈkɑːŋkərər",
+    "ukphone": "ˈkɒŋkərə"
+  },
+  {
+    "name": "jagged",
+    "trans": [
+      "凹凸不平的；锯齿状的"
+    ],
+    "usphone": "ˈdʒæɡɪd",
+    "ukphone": "ˈdʒæɡɪd"
+  },
+  {
+    "name": "haze",
+    "trans": [
+      "烟霭；霾"
+    ],
+    "usphone": "heɪz",
+    "ukphone": "heɪz"
+  },
+  {
+    "name": "tinge",
+    "trans": [
+      "着淡色于…；使带有一点（情绪、特质等）"
+    ],
+    "usphone": "tɪndʒ",
+    "ukphone": "tɪndʒ"
+  },
+  {
+    "name": "shade",
+    "trans": [
+      "浓淡，深浅，色度；背阴处，阴凉处"
+    ],
+    "usphone": "ʃeɪd",
+    "ukphone": "ʃeɪd"
+  },
+  {
+    "name": "abiding",
+    "trans": [
+      "（感情或信念等）长久的，持久的"
+    ],
+    "usphone": "əˈbaɪdɪŋ",
+    "ukphone": "əˈbaɪdɪŋ"
+  },
+  {
+    "name": "swerve",
+    "trans": [
+      "（为避免碰撞）突然转向一边"
+    ],
+    "usphone": "swɜːrv",
+    "ukphone": "swɜːv"
+  },
+  {
+    "name": "shimmy",
+    "trans": [
+      "一摇一摆地走（移动）"
+    ],
+    "usphone": "ˈʃɪmi",
+    "ukphone": "ˈʃɪmi"
+  },
+  {
+    "name": "trundle",
+    "trans": [
+      "（使）缓慢移动（滚动）"
+    ],
+    "usphone": "ˈtrʌndl",
+    "ukphone": "ˈtrʌndl"
+  },
+  {
+    "name": "caravan",
+    "trans": [
+      "（尤指穿越沙漠地带的）旅行队，商队；（带有食宿设备的）旅行拖车"
+    ],
+    "usphone": "ˈkærəvæn",
+    "ukphone": "ˈkærəvæn"
+  },
+  {
+    "name": "spice",
+    "trans": [
+      "香料"
+    ],
+    "usphone": "spaɪs",
+    "ukphone": "spaɪs"
+  },
+  {
+    "name": "fell",
+    "trans": [
+      "（用力）击倒（某人）；砍伐（树木）"
+    ],
+    "usphone": "fel",
+    "ukphone": "fel"
+  },
+  {
+    "name": "peril",
+    "trans": [
+      "（活动或情况的）危险"
+    ],
+    "usphone": "ˈperəl",
+    "ukphone": "ˈperəl"
+  },
+  {
+    "name": "climatic",
+    "trans": [
+      "气候的"
+    ],
+    "usphone": "klaɪˈmætɪk",
+    "ukphone": "klaɪˈmætɪk"
+  },
+  {
+    "name": "traverse",
+    "trans": [
+      "跨过；穿过；横越；横穿"
+    ],
+    "usphone": "trəˈvɜːrs",
+    "ukphone": "trəˈvɜːs"
+  },
+  {
+    "name": "hostile",
+    "trans": [
+      "敌人的；敌方的"
+    ],
+    "usphone": "ˈhɑːstl",
+    "ukphone": "ˈhɒstaɪl"
+  },
+  {
+    "name": "territory",
+    "trans": [
+      "领土；版图；领地"
+    ],
+    "usphone": "ˈterətɔːri",
+    "ukphone": "ˈterətri"
+  },
+  {
+    "name": "persist",
+    "trans": [
+      "坚持；执意"
+    ],
+    "usphone": "pərˈsɪst",
+    "ukphone": "pəˈsɪst"
+  },
+  {
+    "name": "thirst",
+    "trans": [
+      "渴；口渴"
+    ],
+    "usphone": "θɜːrst",
+    "ukphone": "θɜːst"
+  },
+  {
+    "name": "ideology",
+    "trans": [
+      "思想体系；思想意识"
+    ],
+    "usphone": "ˌaɪdiˈɑːlədʒi",
+    "ukphone": "ˌaɪdiˈɒlədʒi"
+  },
+  {
+    "name": "allure",
+    "trans": [
+      "诱惑；魅力；吸引力"
+    ],
+    "usphone": "əˈlʊr",
+    "ukphone": "əˈljʊə"
+  },
+  {
+    "name": "intrinsic",
+    "trans": [
+      "本质的；内在的；固有的"
+    ],
+    "usphone": "ɪnˈtrɪnsɪk",
+    "ukphone": "ɪnˈtrɪnsɪk"
+  },
+  {
+    "name": "romance",
+    "trans": [
+      "传奇色彩；浪漫情调；罗曼史；风流韵事"
+    ],
+    "usphone": "roʊˈmæns",
+    "ukphone": "rəʊˈmæns"
+  },
+  {
+    "name": "interpret",
+    "trans": [
+      "把…理解（解释）为；口译"
+    ],
+    "usphone": "ɪnˈtɜːrprɪt",
+    "ukphone": "ɪnˈtɜːprɪt"
+  },
+  {
+    "name": "durable",
+    "trans": [
+      "持久的"
+    ],
+    "usphone": "ˈdʊrəbl",
+    "ukphone": "ˈdjʊərəbl"
+  },
+  {
+    "name": "testament",
+    "trans": [
+      "是…的证据；是…的证明"
+    ],
+    "usphone": "ˈtestəmənt",
+    "ukphone": "ˈtestəmənt"
+  },
+  {
+    "name": "dazzle",
+    "trans": [
+      "使……倾倒"
+    ],
+    "usphone": "ˈdæzl",
+    "ukphone": "ˈdæzl"
+  },
+  {
+    "name": "retrace",
+    "trans": [
+      "重走（别人走过的路程）"
+    ],
+    "usphone": "rɪˈtreɪs",
+    "ukphone": "rɪˈtreɪs"
+  },
+  {
+    "name": "Buddhist",
+    "trans": [
+      "佛教的；佛教徒"
+    ],
+    "usphone": "ˈbuːdɪst",
+    "ukphone": "ˈbʊdɪst"
+  },
+  {
+    "name": "grotto",
+    "trans": [
+      "小洞穴"
+    ],
+    "usphone": "ˈɡrɑːtoʊ",
+    "ukphone": "ˈɡrɒtəʊ"
+  },
+  {
+    "name": "drift",
+    "trans": [
+      "缓缓移动；缓慢行走"
+    ],
+    "usphone": "drɪft",
+    "ukphone": "drɪft"
+  },
+  {
+    "name": "scenic",
+    "trans": [
+      "景色优美的"
+    ],
+    "usphone": "ˈsiːnɪk",
+    "ukphone": "ˈsiːnɪk"
+  },
+  {
+    "name": "formation",
+    "trans": [
+      "（岩石或云朵的）形成物，形状；构成，组成"
+    ],
+    "usphone": "fɔːrˈmeɪʃn",
+    "ukphone": "fɔːˈmeɪʃn"
+  },
+  {
+    "name": "oasis",
+    "trans": [
+      "（沙漠中的）绿洲"
+    ],
+    "usphone": "oʊˈeɪsɪs",
+    "ukphone": "əʊˈeɪsɪs"
+  },
+  {
+    "name": "dune",
+    "trans": [
+      "（海边或沙漠中的）沙丘"
+    ],
+    "usphone": "duːn",
+    "ukphone": "djuːn"
+  },
+  {
+    "name": "ridge",
+    "trans": [
+      "山脊"
+    ],
+    "usphone": "rɪdʒ",
+    "ukphone": "rɪdʒ"
+  },
+  {
+    "name": "superhighway",
+    "trans": [
+      "超级高速公路"
+    ],
+    "usphone": "ˌsuːpərˈhaɪweɪ",
+    "ukphone": "ˌsuːpəˈhaɪweɪ"
+  },
+  {
+    "name": "stretch",
+    "trans": [
+      "延伸；绵延"
+    ],
+    "usphone": "stretʃ",
+    "ukphone": "stretʃ"
+  },
+  {
+    "name": "catapult",
+    "trans": [
+      "把……弹（射）出去"
+    ],
+    "usphone": "ˈkætəpʌlt",
+    "ukphone": "ˈkætəpʌlt"
+  },
+  {
+    "name": "awe",
+    "trans": [
+      "敬畏；赞叹"
+    ],
+    "usphone": "ɔː",
+    "ukphone": "ɔː"
+  },
+  {
+    "name": "sorrow",
+    "trans": [
+      "令人悲伤的事；不幸"
+    ],
+    "usphone": "ˈsɑːroʊ",
+    "ukphone": "ˈsɒrəʊ"
+  },
+  {
+    "name": "hazardous",
+    "trans": [
+      "危险的；有害的"
+    ],
+    "usphone": "ˈhæzərdəs",
+    "ukphone": "ˈhæzədəs"
+  },
+  {
+    "name": "bleak",
+    "trans": [
+      "无遮掩的；荒凉的；索然无味的"
+    ],
+    "usphone": "bliːk",
+    "ukphone": "bliːk"
+  },
+  {
+    "name": "formidable",
+    "trans": [
+      "令人敬畏的；可怕的"
+    ],
+    "usphone": "ˈfɔːrmɪdəbl",
+    "ukphone": "ˈfɔːmɪdəbl"
+  },
+  {
+    "name": "harsh",
+    "trans": [
+      "恶劣的；艰苦的；严峻的"
+    ],
+    "usphone": "hɑːrʃ",
+    "ukphone": "hɑːʃ"
+  },
+  {
+    "name": "starvation",
+    "trans": [
+      "饥饿；挨饿；饿死"
+    ],
+    "usphone": "stɑːrˈveɪʃn",
+    "ukphone": "stɑːˈveɪʃn"
+  },
+  {
+    "name": "civilization",
+    "trans": [
+      "文明（社会）"
+    ],
+    "usphone": "ˌsɪvələˈzeɪʃn",
+    "ukphone": "ˌsɪvəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "precede",
+    "trans": [
+      "先于…（发生或出现）"
+    ],
+    "usphone": "prɪˈsiːd",
+    "ukphone": "prɪˈsiːd"
+  },
+  {
+    "name": "endurance",
+    "trans": [
+      "忍耐力"
+    ],
+    "usphone": "ɪnˈdʊrəns",
+    "ukphone": "ɪnˈdjʊərəns"
+  },
+  {
+    "name": "trick sb. into sth. / doing sth.",
+    "trans": [
+      "设计诱使某人做某事"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "set sail (for/from)",
+    "trans": [
+      "起航"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "during / in / throughout / over the course of sth.",
+    "trans": [
+      "在…期间"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "contend with",
+    "trans": [
+      "（不得不）处理问题，对付困境"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Marco Polo",
+    "trans": [
+      "马可·波罗（意大利旅行家）"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Common Era",
+    "trans": [
+      "公元"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Constantinople",
+    "trans": [
+      "君士坦丁堡（伊斯坦布尔的旧称）"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  }
+]

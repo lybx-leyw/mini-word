@@ -1,0 +1,374 @@
+[
+  {
+    "name": "derive",
+    "trans": [
+      "源自；源于",
+      "得到，获得（优势或愉快的感受）"
+    ],
+    "usphone": "dɪˈraɪv",
+    "ukphone": "dɪˈraɪv"
+  },
+  {
+    "name": "arouse",
+    "trans": [
+      "激起……的性欲",
+      "激起（感情、态度）"
+    ],
+    "usphone": "əˈraʊz",
+    "ukphone": "əˈraʊz"
+  },
+  {
+    "name": "cellular",
+    "trans": [
+      "由细胞组成的；细胞的"
+    ],
+    "usphone": "ˈseljələr",
+    "ukphone": "ˈseljələ"
+  },
+  {
+    "name": "prompt",
+    "trans": [
+      "（计算机屏幕上的）提示，提示符",
+      "引起，激起（某人说或做某事）"
+    ],
+    "usphone": "prɑːmpt",
+    "ukphone": "prɒmpt"
+  },
+  {
+    "name": "command",
+    "trans": [
+      "指令"
+    ],
+    "usphone": "kəˈmænd",
+    "ukphone": "kəˈmɑːnd"
+  },
+  {
+    "name": "recipient",
+    "trans": [
+      "接受者；领受者"
+    ],
+    "usphone": "rɪˈsɪpiənt",
+    "ukphone": "rɪˈsɪpiənt"
+  },
+  {
+    "name": "circulation",
+    "trans": [
+      "血液循环"
+    ],
+    "usphone": "ˌsɜːrkjəˈleɪʃn",
+    "ukphone": "ˌsɜːkjəˈleɪʃn"
+  },
+  {
+    "name": "insulin",
+    "trans": [
+      "胰岛素"
+    ],
+    "usphone": "ˈɪnsəlɪn",
+    "ukphone": "ˈɪnsjəlɪn"
+  },
+  {
+    "name": "glucose",
+    "trans": [
+      "葡萄糖"
+    ],
+    "usphone": "ˈɡluːkoʊs",
+    "ukphone": "ˈɡluːkəʊs"
+  },
+  {
+    "name": "testosterone",
+    "trans": [
+      "睾酮"
+    ],
+    "usphone": "teˈstɑːstəroʊn",
+    "ukphone": "teˈstɒstərəʊn"
+  },
+  {
+    "name": "leptin",
+    "trans": [
+      "瘦蛋白"
+    ],
+    "usphone": "ˈleptɪn",
+    "ukphone": "ˈleptɪn"
+  },
+  {
+    "name": "overeat",
+    "trans": [
+      "吃得过多；暴食"
+    ],
+    "usphone": "ˌoʊvərˈiːt",
+    "ukphone": "ˌəʊvərˈiːt"
+  },
+  {
+    "name": "diffusely",
+    "trans": [
+      "弥漫地；扩散地；漫射地"
+    ],
+    "usphone": "dɪˈfjuːsli",
+    "ukphone": "dɪˈfjuːsli"
+  },
+  {
+    "name": "thyroid",
+    "trans": [
+      "甲状腺"
+    ],
+    "usphone": "ˈθaɪrɔɪd",
+    "ukphone": "ˈθaɪrɔɪd"
+  },
+  {
+    "name": "sluggish",
+    "trans": [
+      "缓慢的；迟缓的；懒洋洋的"
+    ],
+    "usphone": "ˈslʌɡɪʃ",
+    "ukphone": "ˈslʌɡɪʃ"
+  },
+  {
+    "name": "oblivious",
+    "trans": [
+      "不知道的；未察觉到的"
+    ],
+    "usphone": "əˈblɪviəs",
+    "ukphone": "əˈblɪviəs"
+  },
+  {
+    "name": "boost",
+    "trans": [
+      "促进；推动；使兴旺"
+    ],
+    "usphone": "buːst",
+    "ukphone": "buːst"
+  },
+  {
+    "name": "adrenaline",
+    "trans": [
+      "肾上腺素"
+    ],
+    "usphone": "əˈdrenəlɪn",
+    "ukphone": "əˈdrenəlɪn"
+  },
+  {
+    "name": "digit",
+    "trans": [
+      "（从0到9的任何一个）数字"
+    ],
+    "usphone": "ˈdɪdʒɪt",
+    "ukphone": "ˈdɪdʒɪt"
+  },
+  {
+    "name": "ephemeral",
+    "trans": [
+      "短暂的；只流行一时的"
+    ],
+    "usphone": "ɪˈfemərəl",
+    "ukphone": "ɪˈfemərəl"
+  },
+  {
+    "name": "inactivate",
+    "trans": [
+      "使不活动；使不活跃"
+    ],
+    "usphone": "ɪnˈæktɪveɪt",
+    "ukphone": "ɪnˈæktɪveɪt"
+  },
+  {
+    "name": "kidney",
+    "trans": [
+      "肾；肾脏"
+    ],
+    "usphone": "ˈkɪdni",
+    "ukphone": "ˈkɪdni"
+  },
+  {
+    "name": "exception",
+    "trans": [
+      "例外；除外"
+    ],
+    "usphone": "ɪkˈsepʃn",
+    "ukphone": "ɪkˈsepʃn"
+  },
+  {
+    "name": "linger",
+    "trans": [
+      "继续留存（较惯常或理想的时间长）"
+    ],
+    "usphone": "ˈlɪŋɡər",
+    "ukphone": "ˈlɪŋɡə"
+  },
+  {
+    "name": "predictive",
+    "trans": [
+      "预测的；预言的；前瞻的"
+    ],
+    "usphone": "prɪˈdɪktɪv",
+    "ukphone": "prɪˈdɪktɪv"
+  },
+  {
+    "name": "midway",
+    "trans": [
+      "（一段时间）在中间的；到一半（的）"
+    ],
+    "usphone": "ˌmɪdˈweɪ",
+    "ukphone": "ˌmɪdˈweɪ"
+  },
+  {
+    "name": "anticipation",
+    "trans": [
+      "期望；盼望"
+    ],
+    "usphone": "ænˌtɪsɪˈpeɪʃn",
+    "ukphone": "ænˌtɪsɪˈpeɪʃn"
+  },
+  {
+    "name": "gastrin",
+    "trans": [
+      "胃泌素；促胃液素"
+    ],
+    "usphone": "ˈɡæstrɪn",
+    "ukphone": "ˈɡæstrɪn"
+  },
+  {
+    "name": "trigger",
+    "trans": [
+      "引发；激发（尤指一系列事件）"
+    ],
+    "usphone": "ˈtrɪɡər",
+    "ukphone": "ˈtrɪɡə"
+  },
+  {
+    "name": "acid",
+    "trans": [
+      "酸（一种化学物质）"
+    ],
+    "usphone": "ˈæsɪd",
+    "ukphone": "ˈæsɪd"
+  },
+  {
+    "name": "digestion",
+    "trans": [
+      "消化（过程）"
+    ],
+    "usphone": "daɪˈdʒestʃən",
+    "ukphone": "daɪˈdʒestʃən"
+  },
+  {
+    "name": "gland",
+    "trans": [
+      "腺"
+    ],
+    "usphone": "ɡlænd",
+    "ukphone": "ɡlænd"
+  },
+  {
+    "name": "tumour",
+    "trans": [
+      "肿瘤；肿块；瘤"
+    ],
+    "usphone": "ˈtuːmər",
+    "ukphone": "ˈtjuːmə"
+  },
+  {
+    "name": "hyperthyroidism",
+    "trans": [
+      "甲状腺功能亢进"
+    ],
+    "usphone": "ˌhaɪpərˈθaɪrɔɪdɪzəm",
+    "ukphone": "ˌhaɪpəˈθaɪrɔɪdɪzəm"
+  },
+  {
+    "name": "stature",
+    "trans": [
+      "身高；身材"
+    ],
+    "usphone": "ˈstætʃər",
+    "ukphone": "ˈstætʃə"
+  },
+  {
+    "name": "surge",
+    "trans": [
+      "（大量液体）汹涌；（电流）浪涌；（化学物质）激增"
+    ],
+    "usphone": "sɜːrdʒ",
+    "ukphone": "sɜːdʒ"
+  },
+  {
+    "name": "meanwhile",
+    "trans": [
+      "而（用于强调两种情况之间的差异）"
+    ],
+    "usphone": "ˈmiːnwaɪl",
+    "ukphone": "ˈmiːnwaɪl"
+  },
+  {
+    "name": "suppress",
+    "trans": [
+      "抑制（生长、发展等）",
+      "平定，制止，镇压"
+    ],
+    "usphone": "səˈpres",
+    "ukphone": "səˈpres"
+  },
+  {
+    "name": "urine",
+    "trans": [
+      "尿"
+    ],
+    "usphone": "ˈjʊrɪn",
+    "ukphone": "ˈjʊərɪn"
+  },
+  {
+    "name": "pee",
+    "trans": [
+      "撒尿"
+    ],
+    "usphone": "piː",
+    "ukphone": "piː"
+  },
+  {
+    "name": "act on / upon",
+    "trans": [
+      "根据……行事"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "top up",
+    "trans": [
+      "补足；将…增加到所需之量"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sign off",
+    "trans": [
+      "（写非正式信件时）收笔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Ernest Starling",
+    "trans": [
+      "欧内斯特·斯塔林"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "the Royal College of Physicians",
+    "trans": [
+      "（英国）皇家内科医师学会"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Frederic Martini",
+    "trans": [
+      "弗雷德里克·马蒂尼（人名）"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  }
+]
